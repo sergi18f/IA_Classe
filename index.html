@@ -100,7 +100,60 @@
                 </tr>
             </table>
         </section>
-        <section></section>
+        <section>
+            <h2>Deixa la teva valoració</h2>
+
+            <form action="processar" method="post">
+                <p>
+                    <label for="nom">Nom:</label>
+                    <input type="text" name="nom" id="nom" placeholder="Escriu el teu nom">
+                </p>
+
+                <p>
+                    <label for="correu">Correu electrònic:</label>
+                    <input type="email" name="correu" id="correu" placeholder="exemple@gmail.com">
+                </p>
+
+                <p>
+                    <label for="ia">Quina IA vols valorar?</label>
+                    <select name="ia" id="ia">
+                        <option value="goblin-tools">Goblin Tools</option>
+                        <option value="napkin">Napkin.ai</option>
+                        <option value="krea">Krea</option>
+                    </select>
+                </p>
+
+                <p>Com valores aquesta IA?</p>
+                <p>
+                    <input type="radio" name="valoracio" id="excel-lent" value="excel-lent">
+                    <label for="excel-lent">Excel·lent</label>
+
+                    <input type="radio" name="valoracio" id="bona" value="bona">
+                    <label for="bona">Bona</label>
+
+                    <input type="radio" name="valoracio" id="millorable" value="millorable">
+                    <label for="millorable">Millorable</label>
+                </p>
+
+                <p>
+                    <label for="comentari">Comentari:</label><br>
+                    <textarea name="comentari" id="comentari" rows="4" cols="50" placeholder="Escriu aquí els teus comentaris..."></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="novetats" id="novetats">
+                    <label for="novetats">Vull rebre novetats sobre IA</label>
+                </p>
+
+                <input type="submit" value="Enviar">
+            </form>
+
+
+
+
+
+
+        </section>
         <aside>
             <h3>Les IAs més utilitzades</h3>
             <ol>
